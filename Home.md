@@ -3,7 +3,7 @@ Welcome to the gentooplusplus wiki!
 # What is this
 This is a GentooPlusPlus repository. If you would like to enable it, please follow the official Gentoo [manual](https://wiki.gentoo.org/wiki/Ebuild_repository#Installing_packages_from_other_repositories) - the repository name is "gentooplusplus".
 
-# Is this a verified repository?
+# Is this a verified Gentoo repository?
 Yes, it is. [Proof](https://repos.gentoo.org/#gentooplusplus)
 
 # How to enable it, I don't want to read the manual.
