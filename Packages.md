@@ -5,7 +5,10 @@ P.S. I have created some scripts working locally which check for updates of pack
 # Description of packages
 
 ## acct-group and acct-user
-(TBW)
+### genai
+This package creates a user called "genai" which will be the proud owner and executing one of AI-related packages.
+### media
+This package creates a user called "media" for the media servers and media-related packages. Why? Sanboxing of the packages and providing the ability to manage the data inside media servers without creating an insecure 777 rights hack whenever possible.
 
 ## dev-python
 (TBW)
