@@ -14,7 +14,8 @@ This package creates a user called "media" for the media servers and media-relat
 (TBW)
 
 ## dev-util
-(TBW)
+### conan
+This package exists in main repo, however there are cases when the version 1.x is required, and it was dropped from the main repo - only 2.x exist there at the time of writing. Some packages still require this outdated version of conan - thus here we go.
 
 ## media-gfx
 (TBW)
