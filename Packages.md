@@ -18,7 +18,12 @@ This package creates a user called "media" for the media servers and media-relat
 This package exists in main repo, however there are cases when the version 1.x is required, and it was dropped from the main repo - only 2.x exist there at the time of writing. Some packages still require this outdated version of conan - thus here we go.
 
 ## media-gfx
-(TBW)
+### orcaslicer
+Just a 3D slicer Orca Slicer.
+### orcaslicer-bin
+3D Orca Slicer binary package if you'd prefer not to wait for it to compile.
+### ultimaker-cura
+Just a 3D slicer Ultimaker Cura.
 
 ## media-video
 ### davinci-resolve
