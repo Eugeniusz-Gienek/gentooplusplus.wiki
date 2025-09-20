@@ -38,7 +38,8 @@ A local sound server - installation is quite straightforward. It supports substr
 Basically a local version of Youtube.
 ### kiwix-tools
 I'd call it a way to have websites like Wikipedia or similar available locally on your server. Let's imagine you are concerned of Wikipedia going down. Just install kiwix and feed it with a snapshot of Wiki. Boom - you have your very own copy of Wikipedia. By the way, there exists also a snapshot of Gentoo wiki - that's convenient.
-(TBW)
+### open-webui
+This is basically a web server working with llama/ollama AI llm engine - e.g. you can install a console version of an AI LLM chatbot llama/ollama but that is sometimes not very convenient - one may want to use it in via browser. This package is providing exactly this - some sort of a web based interface which proxies your interaction with it to a console chatbot. Other perks are also there but you get the main idea.
 
 # Why this repo exists (history)
 As it typically happens I had no plans to create anything like this. One day though I ran into an issue with XFE file manager, tried to find the solution but realized the fix is already there and just not in the main repo. After looking for solutions I realized that the best one would be to create a local repo and add it there, trying to just bump the version and call it a day if everything goes well. Well, that worked great and opened a rabbit hole of possibilities of what can be done. I started experimenting and .... well, results are in this repo. Sharing is caring, they say, so I shared my repo and thus - enjoy!
