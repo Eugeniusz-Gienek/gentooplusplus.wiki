@@ -26,7 +26,8 @@ This is an upscaling video application which can perform two things - increase t
 (TBW)
 
 ## sys-kernel
-(TBW)
+gasket-driver
+This package provides a driver for the Coral Edge TPU.
 
 ## www-misc
 (TBW)
