@@ -61,7 +61,16 @@ This is a video editing application DaVinci Resolve. I found an [ebuild](https:/
 This is an upscaling video application which can perform two things - increase the resolution of the video (e.g. upscaling itself) and increase video fps. the x11 version is a GUI over the CLI video2x. I know, you can also just download an app image from the developer page and use it as it is, however this one is just more convenient as for me (plus compiling with some code optimizations is fun, isn't it? ;) - squeezing some more from your hardware is always a good thing). X11 package uses QT6.
 
 ## sci-ml
-(TBW)
+### comfyui
+ComfyUI - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. User-friendliness is arguable though. Provides its own web server for interactions.
+### kohyas-gui
+Kohya's GUI Web application. it provides a Gradio GUI for [Kohya's Stable Diffusion trainers](https://github.com/kohya-ss/sd-scripts). It uses my fork with some patches in order to make it work and _can_ be outdated more often than I'd prefer. Provides its own web server for interactions.
+### llama-cpp
+Llama.cpp - LLM inference in C/C++. Basically an AI LLAMA Chatbot with _a lot_ of ways to customize it.
+### ollama and ollama-amd
+Ollama - AI LLM chatbot - based on llama.cpp and adapted for easy usage with open-webui. In comparison to llama.cpp - way less ways of customization though. ollama-amd - additional libraries to be installed for the AMD card users.
+### sd-swarmui-web
+So called Stable Swarm - Stable Diffusion SwarmUI web application for generating images and videos. Provides its own web server for interactions.
 
 ## sys-kernel
 gasket-driver
