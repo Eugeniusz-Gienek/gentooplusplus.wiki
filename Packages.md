@@ -17,6 +17,8 @@ P.S. I have created some scripts working locally which check for updates of pack
 (TBW)
 
 ## media-video
+### davinci-resolve
+This is a video editing application DaVinci Resolve. I found an [ebuild](https://bugs.gentoo.org/718070) and merged it with the library fixes performed by Arch Linux users, added some of my fixes as well and it worked. P.S. I posted my changes there and hope they will be applied and this version finally appears in the main repo. In order to install it you have to perform one manual action though - go to [official website](https://www.blackmagicdesign.com/event/davinciresolvedownload) and download the latest version. They require to fill the form before downloading an app. P.S. if the version will be increased and you'd like to use the previous version - you can use their [support page](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion) where there are links to download previous versions. After downloading the file please put it - don't unpack anything, just copy/move it to the Gentoo Distfiles directory - typically it is `/var/cache/distfiles`. Then install the package as usual.
 (TBW)
 
 ## sci-ml
