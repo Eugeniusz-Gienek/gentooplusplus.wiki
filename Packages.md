@@ -49,7 +49,8 @@ I'd call it a way to have websites like Wikipedia or similar available locally o
 This is basically a web server working with llama/ollama AI llm engine - e.g. you can install a console version of an AI LLM chatbot llama/ollama but that is sometimes not very convenient - one may want to use it in via browser. This package is providing exactly this - some sort of a web based interface which proxies your interaction with it to a console chatbot. Other perks are also there but you get the main idea.
 
 ## x11-misc
-(TBW)
+### xfe
+A simple and quick file manager with built-in text editor and other perks.
 
 # Why this repo exists (history)
 As it typically happens I had no plans to create anything like this. One day though I ran into an issue with XFE file manager, tried to find the solution but realized the fix is already there and just not in the main repo. After looking for solutions I realized that the best one would be to create a local repo and add it there, trying to just bump the version and call it a day if everything goes well. Well, that worked great and opened a rabbit hole of possibilities of what can be done. I started experimenting and .... well, results are in this repo. Sharing is caring, they say, so I shared my repo and thus - enjoy!
