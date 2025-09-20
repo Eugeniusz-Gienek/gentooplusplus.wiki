@@ -32,6 +32,12 @@ This is an upscaling video application which can perform two things - increase t
 (TBW)
 
 ## x11-misc
+### Funkwhale
+A local sound server - installation is quite straightforward. It supports substreamer by the way.
+### peertube
+Basically a local version of Youtube.
+### kiwix-tools
+I'd call it a way to have websites like Wikipedia or similar available locally on your server. Let's imagine you are concerned of Wikipedia going down. Just install kiwix and feed it with a snapshot of Wiki. Boom - you have your very own copy of Wikipedia. By the way, there exists also a snapshot of Gentoo wiki - that's convenient.
 (TBW)
 
 # Why this repo exists (history)
