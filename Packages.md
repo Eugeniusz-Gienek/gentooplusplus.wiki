@@ -11,7 +11,36 @@ This package creates a user called "genai" which will be the proud owner and exe
 This package creates a user called "media" for the media servers and media-related packages. Why? Sanboxing of the packages and providing the ability to manage the data inside media servers without creating an insecure 777 rights hack whenever possible.
 
 ## dev-python
-(TBW)
+### asyncgiu
+AsyncGui - Minimalistic Async Library
+### Kivy
+Kivy Open source UI framework written in Python
+### Kivy-Garden
+Kivy garden installation script - basically a set of addons and extensions for Kivy
+### Kivy-MD
+KivyMD is a collection of Material Design compliant widgets for use with Kivy, a framework for cross-platform, touch-enabled graphical applications.
+### asynckivy
+Kivy: Asynckivy is an async library that saves you from ugly callback-style code, like most of async libraries do.
+### buildozer
+Kivy-friendly tool for packaging Python to mobile and desktop.
+### distro
+Reliable machine-readable Linux distribution information for Python
+### fastapi
+FastAPI is a modern, fast (high-performance), web framework for building APIs with Python based on standard Python type hints.
+### flet
+Flet is a Python framework that enables you to easily build real-time apps.
+### materialyoucolor
+Material You color algorithms for python.
+### node-semver
+Python version of node-semver, the semantic versioner for npm. Yes, not serVer, seMver.
+### python-gettext
+This implementation of Gettext for Python includes a Msgfmt class which can be used to generate compiled mo files from Gettext po files and includes support for the newer msgctxt keyword.
+### repath
+A port of the node module path-to-regexp to Python.
+### six
+Python 2 and 3 compatibility library. Yes, it is still sometimes needed. Yes, I've seen the calendar.
+### toml
+Python library for handling TOML files.
 
 ## dev-util
 ### conan
