@@ -19,7 +19,8 @@ P.S. I have created some scripts working locally which check for updates of pack
 ## media-video
 ### davinci-resolve
 This is a video editing application DaVinci Resolve. I found an [ebuild](https://bugs.gentoo.org/718070) and merged it with the library fixes performed by Arch Linux users, added some of my fixes as well and it worked. P.S. I posted my changes there and hope they will be applied and this version finally appears in the main repo. In order to install it you have to perform one manual action though - go to [official website](https://www.blackmagicdesign.com/event/davinciresolvedownload) and download the latest version. They require to fill the form before downloading an app. P.S. if the version will be increased and you'd like to use the previous version - you can use their [support page](https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion) where there are links to download previous versions. After downloading the file please put it - don't unpack anything, just copy/move it to the Gentoo Distfiles directory - typically it is `/var/cache/distfiles`. Then install the package as usual.
-(TBW)
+### video2x and video2x-x11
+This is an upscaling video application which can perform two things - increase the resolution of the video (e.g. upscaling itself) and increase video fps. the x11 version is a GUI over the CLI video2x. I know, you can also just download an app image from the developer page and use it as it is, however this one is just more convenient as for me (plus compiling with some code optimizations is fun, isn't it? ;) - squeezing some more from your hardware is always a good thing). X11 package uses QT6.
 
 ## sci-ml
 (TBW)
